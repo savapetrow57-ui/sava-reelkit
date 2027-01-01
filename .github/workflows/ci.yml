@@ -1,0 +1,20 @@
+name: Test and render demo
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python -m unittest discover -s tests -v
+      - run: python examples/make_demo.py
+      - run: python reelkit.py render examples/project.json --out ci-demo
+      - run: python -c "import json; q=json.load(open('ci-demo/qa.json')); assert q['decode_ok'] and all(c['pass'] for c in q['checks'])"
+      - run: python tests/render_integration.py
