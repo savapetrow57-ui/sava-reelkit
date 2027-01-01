@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "title": "One idea, three shots",
+  "settings": {"width": 720, "height": 1280, "fps": 25, "crf": 19, "fit": "pad"},
+  "clips": [
+    {"file":"assets/clip1.mp4","start":0,"end":2,"action":"Hook: one idea","prompt":"Show a single object against a deep blue background."},
+    {"file":"assets/clip2.mp4","start":0,"end":2,"action":"Development: give it shape","prompt":"Continue with restrained movement in a green palette."},
+    {"file":"assets/clip3.mp4","start":0,"end":2,"action":"Payoff: make it memorable","prompt":"End on a single readable detail in violet."}
+  ],
+  "captions": [
+    {"start":0.1,"end":1.9,"text":"ONE IDEA"},
+    {"start":2.1,"end":3.9,"text":"ДАЙ ЕЙ ФОРМУ"},
+    {"start":4.1,"end":5.9,"text":"MAKE IT MEMORABLE"}
+  ]
+}
