@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Matt Pocock Skills",
+    "group": "development",
+    "url": "https://github.com/mattpocock/skills",
+    "use": "Engineering patterns, focused skills",
+    "license": "MIT",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Superpowers",
+    "group": "development",
+    "url": "https://github.com/obra/superpowers",
+    "use": "Planning, test-first delivery, QA",
+    "license": "MIT",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Ponytail",
+    "group": "development",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "use": "Reduce unnecessary complexity",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "GStack",
+    "group": "development",
+    "url": "https://github.com/garrytan/gstack",
+    "use": "Review, QA and release workflow",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "BMAD Method",
+    "group": "development",
+    "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+    "use": "Specification and product planning",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "GSD",
+    "group": "development",
+    "url": "https://github.com/open-gsd/gsd-core",
+    "use": "Spec-driven development",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "UI UX Pro Max",
+    "group": "design",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "use": "Design system and UI choices",
+    "license": "MIT",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Taste",
+    "group": "design",
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "use": "Art direction and UI references",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Impeccable",
+    "group": "design",
+    "url": "https://github.com/pbakaus/impeccable",
+    "use": "Interface audit and polish",
+    "license": "Apache-2.0",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Archify",
+    "group": "design",
+    "url": "https://github.com/tt-a1i/archify",
+    "use": "Architecture and interactive diagrams",
+    "license": "Apache-2.0 (historical MIT grants)",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Understand Anything",
+    "group": "design",
+    "url": "https://github.com/KnowifyLab/Understand-Anything",
+    "use": "Codebase knowledge map",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Diagram Design",
+    "group": "design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "use": "HTML/SVG diagram presentation",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "REA",
+    "group": "research",
+    "url": "https://github.com/morluto/rea",
+    "use": "Authorized reverse-engineering tasks only",
+    "license": "MIT",
+    "priority": "separate",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Graphify",
+    "group": "research",
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "use": "Local code and document maps",
+    "license": "Apache-2.0 / MIT (check component)",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Agent Reach",
+    "group": "research",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "use": "Public-source research when permitted",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Career Ops",
+    "group": "research",
+    "url": "https://github.com/career-ops-hq/career-ops",
+    "use": "Job-search workflow; unrelated to video",
+    "license": "MIT",
+    "priority": "separate",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Last 30 Days",
+    "group": "research",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "use": "Recent public social research",
+    "license": "MIT",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Headroom",
+    "group": "research",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "use": "Context compression; careful accuracy review",
+    "license": "Apache-2.0",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Skills by Anthropic",
+    "group": "content",
+    "url": "https://github.com/anthropics/skills",
+    "use": "Document and presentation creation",
+    "license": "Apache-2.0 for many skills; verify per folder",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "HyperFrames",
+    "group": "content",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "use": "HTML-to-video rendering and compositing",
+    "license": "Apache-2.0",
+    "priority": "first",
+    "status": "Existing HyperFrames skill is available in this assistant environment; external repo not installed in ReelKit.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "OpenMontage",
+    "group": "content",
+    "url": "https://github.com/OpenMontageInc/OpenMontage",
+    "use": "Multi-stage video production and editing",
+    "license": "AGPL-3.0",
+    "priority": "first",
+    "status": "Previously tested as a separate video tool; AGPL source not bundled.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "PPT Master",
+    "group": "content",
+    "url": "https://github.com/hugohe3/ppt-master",
+    "use": "Native PowerPoint generation",
+    "license": "MIT; optional AGPL-3.0 dependency",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Humanizer",
+    "group": "content",
+    "url": "https://github.com/blader/humanizer",
+    "use": "Natural editing of marketing copy",
+    "license": "MIT",
+    "priority": "optional",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  },
+  {
+    "name": "Marketing Skills",
+    "group": "content",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "use": "Content experiments, analytics, SEO",
+    "license": "MIT",
+    "priority": "first",
+    "status": "Repository verified; not installed, not executed.",
+    "verified": "2027-01-01"
+  }
+]
